@@ -1,5 +1,5 @@
 /* 과외선생님.kr 공통 스크립트 */
-var CHANNEL_PLUGIN_KEY = ""; // 채널톡 플러그인 키 (새 채널 생성 후 입력)
+var CHANNEL_PLUGIN_KEY = "7c787eb7-a351-4b6b-a33b-895747322eea"; // 채널톡 플러그인 키 (새 채널 생성 후 입력)
 var FORM_ENDPOINT = "https://formsubmit.co/ajax/ookkoo12@naver.com";
 (function(){
   var b=document.querySelector('.menu-btn'),n=document.querySelector('nav.gnb');
